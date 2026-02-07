@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  color: #333;
+  padding-bottom: 50px;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #4f46e5, #2563eb);
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 3rem;
+}
+
+.header p {
+  opacity: 0.9;
+  margin-top: 10px;
+}
+
+/* Editor */
+.editor {
+  max-width: 800px;
+  background: #fff;
+  margin: -40px auto 40px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.editor h2 {
+  margin-bottom: 20px;
+}
+
+.editor label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.editor input,
+.editor select,
+.editor textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.editor textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.editor button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.editor button:hover {
+  background: #1e40af;
+}
+
+/* Blogs */
+.blogs {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.blogs h2 {
+  margin-bottom: 20px;
+}
+
+.blog-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.blog-card h3 {
+  color: #2563eb;
+}
+
+.blog-meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.blog-actions {
+  margin-top: 15px;
+}
+
+.blog-actions button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit {
+  background: #facc15;
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+}

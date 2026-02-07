@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MindBlog – Write Your Thoughts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>🧠 MindBlog</h1>
+    <p>Write. Edit. Publish. Your ideas matter.</p>
+  </header>
+
+  <!-- Blog Form -->
+  <section class="editor">
+    <h2>Create / Edit Blog Post</h2>
+
+    <input type="hidden" id="postId">
+
+    <label>Title</label>
+    <input type="text" id="title" placeholder="Enter blog title" required>
+
+    <label>Author</label>
+    <input type="text" id="author" placeholder="Your name" required>
+
+    <label>Category</label>
+    <select id="category">
+      <option value="Technology">Technology</option>
+      <option value="Education">Education</option>
+      <option value="Lifestyle">Lifestyle</option>
+      <option value="Personal">Personal</option>
+    </select>
+
+    <label>Content</label>
+    <textarea id="content" placeholder="Write your blog here..." required></textarea>
+
+    <button onclick="savePost()">Publish Blog</button>
+  </section>
+
+  <!-- Blog Posts -->
+  <section class="blogs">
+    <h2>Published Blogs</h2>
+    <div id="blogList"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
